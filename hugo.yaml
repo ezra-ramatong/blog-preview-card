@@ -1,0 +1,6 @@
+baseURL: https://example.org/
+languageCode: en-us
+title: Blog Preview Card
+caches:
+  images:
+    dir: :cacheDir/images
